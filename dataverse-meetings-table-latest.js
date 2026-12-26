@@ -1,2 +1,2 @@
-window.GFCM_MEETINGS_LATEST = {"file":"dataverse-meetings-table-20261226-1000.js","path":"dataverse-meetings-table-20261226-1000.js","generatedAt":"2026-12-26T10:00:56Z","source":"Dataverse"}
+window.GFCM_MEETINGS_LATEST = {"file":"dataverse-meetings-table-20261226-1200.js","path":"dataverse-meetings-table-20261226-1200.js","generatedAt":"2026-12-26T12:00:51Z","source":"Dataverse"}
 ;
